@@ -1,0 +1,31 @@
+
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: linear-gradient(135deg, #c7e8ff, #f9d6ff); font-family: Arial, sans-serif; color: #25253b; }
+.game { width: min(92%, 520px); margin: 24px 0; padding: 32px; text-align: center; background: #fff; border-radius: 24px; box-shadow: 0 14px 40px #53607844; }
+h1 { margin: 0; font-size: 2.4rem; }
+h2 { margin: 0 0 12px; font-size: 1.2rem; }
+.instructions { margin: 10px 0 20px; }
+.name-box { display: grid; gap: 6px; max-width: 280px; margin: 0 auto 18px; text-align: left; font-weight: bold; }
+.name-box input { width: 100%; padding: 10px; border: 2px solid #c9c9e8; border-radius: 9px; font: inherit; }
+.challenge-picker { margin: 0 0 16px; }
+.challenge-picker p { margin: 0 0 8px; font-weight: bold; }
+.mode-button { border: 2px solid #3434a7; border-radius: 9px; padding: 8px 10px; margin: 3px; background: #fff; color: #3434a7; font-weight: bold; cursor: pointer; }
+.mode-button.selected { background: #3434a7; color: #fff; }
+.custom-time-box { display: grid; gap: 6px; max-width: 220px; margin: 12px auto 8px; text-align: left; font-weight: bold; }
+.custom-time-box input { width: 100%; padding: 8px; border: 2px solid #c9c9e8; border-radius: 9px; font: inherit; }
+.custom-time-button { margin-top: 4px; }
+.scoreboard { display: flex; justify-content: space-around; gap: 8px; font-weight: bold; }
+.scoreboard p { margin: 6px 0; }
+.sound-toggle { display: inline-flex; align-items: center; gap: 6px; margin: 4px 0; font-size: .9rem; font-weight: bold; }
+.sound-toggle input { accent-color: #3434a7; }
+.color-word { min-height: 94px; margin: 20px 0; font-size: clamp(3rem, 13vw, 5rem); font-weight: 900; }
+.choices { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.choice, .start-button { border: 0; border-radius: 12px; padding: 16px; color: #fff; font-size: 1.1rem; font-weight: bold; cursor: pointer; transition: transform .15s; }
+.choice:hover, .start-button:hover { transform: scale(1.04); }
+.choice:disabled, .mode-button:disabled { cursor: not-allowed; opacity: .5; transform: none; }
+.message { min-height: 24px; font-weight: bold; }
+.start-button { margin-top: 8px; background: #3434a7; }
+.leaderboard { margin-top: 28px; padding: 18px; border-radius: 14px; background: #f3f2ff; text-align: left; }
+.leaderboard ol { margin: 0; padding-left: 28px; }
+.leaderboard li { padding: 4px 0; }
+.creator-credit { position: fixed; right: 10px; bottom: 10px; z-index: 10; margin: 0; padding: 6px 9px; border-radius: 8px; background: #fff; color: #3434a7; font-size: .8rem; font-weight: bold; box-shadow: 0 2px 8px #53607855; }
