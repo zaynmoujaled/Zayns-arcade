@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dodge Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-card">
+    <h1>Dodge Game</h1>
+    <p>Move left and right. Don't get hit!</p>
+    <div class="score-row">
+      <span>Score: <strong id="score">0</strong></span>
+      <span>Best: <strong id="best">0</strong></span>
+    </div>
+    <label class="speed-control" for="speed-slider">Block speed: <strong id="speed-value">10</strong>/50
+      <input id="speed-slider" type="range" min="1" max="50" value="10">
+    </label>
+    <div id="arena" class="arena" aria-label="Game area">
+      <div id="player" class="player"></div>
+    </div>
+    <p id="message" class="message">Press Start, then tap Left or Right.</p>
+    <button id="start-button">Start Game</button>
+    <div class="controls" aria-label="Movement controls">
+      <button id="left-button" class="move-button" type="button">◀ Left</button>
+      <button id="right-button" class="move-button" type="button">Right ▶</button>
+    </div>
+  </main>
+  <p class="creator-credit">Made by Zayn Joojo Moujaled</p>
+  <script src="game.js"></script>
+</body>
+</html>
