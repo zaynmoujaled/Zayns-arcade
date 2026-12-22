@@ -1,10 +1,42 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Color Match</title><link rel="stylesheet" href="style.css"></head>
-<body><main class="game">
-  <h1>Color Match</h1><p class="instructions">Click the <strong>INK COLOR</strong>, not the word!</p>
-  <label class="name-box" for="player-name">Your game name<input id="player-name" maxlength="16" placeholder="Pick a nickname" autocomplete="nickname"></label>
-  <section class="challenge-picker"><p>Choose a challenge:</p><button class="mode-button selected" data-seconds="30">30 seconds</button><button class="mode-button" data-seconds="60">60 seconds</button><button class="mode-button" data-seconds="90">90 seconds</button><label class="custom-time-box" for="custom-time">Custom time (1–100 seconds)<input id="custom-time" type="number" min="1" max="100" value="30"></label><button id="custom-time-button" class="mode-button custom-time-button">Use custom time</button></section>
-  <section class="scoreboard"><p>Score: <span id="score">0</span></p><p>Best here: <span id="high-score">0</span></p><p>Time: <span id="time">30</span>s</p><p>Streak: <span id="streak">0</span></p></section><label class="sound-toggle"><input id="sound-toggle" type="checkbox" checked> Sound effects</label>
-  <p id="color-word" class="color-word">BLUE</p><div id="choices" class="choices"></div><p id="message" class="message" aria-live="polite">Pick a nickname and press Start!</p><button id="start-button" class="start-button">Start Game</button>
-  <section class="leaderboard"><h2><span id="leaderboard-time">30</span>-second Leaderboard</h2><ol id="leaderboard-list"><li>Loading scores...</li></ol></section>
-</main><p class="creator-credit">Made by Zayn Joojo Moujaled</p><script src="game.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joojo Arcade</title>
+  <link rel="stylesheet" href="arcade.css">
+</head>
+<body>
+  <main class="arcade-shell">
+    <header class="hero">
+      <p class="eyebrow">WELCOME TO</p>
+      <h1>Joojo Arcade</h1>
+      <p class="tagline">Pick a game and play!</p>
+    </header>
+
+    <section class="game-grid" aria-label="Games">
+      <article class="game-card dodge-card">
+        <div class="game-art" aria-hidden="true">🎯</div>
+        <div class="game-info">
+          <p class="game-number">GAME 01</p>
+          <h2>Dodge Game</h2>
+          <p>Move left and right to avoid the falling blocks.</p>
+          <a class="play-button" href="dodge-game/index.html">PLAY DODGE</a>
+        </div>
+      </article>
+
+      <article class="game-card color-card">
+        <div class="game-art" aria-hidden="true">🌈</div>
+        <div class="game-info">
+          <p class="game-number">GAME 02</p>
+          <h2>Color Match</h2>
+          <p>Click the ink color, not the word, before time runs out.</p>
+          <a class="play-button" href="color-match-game/index.html">PLAY COLORS</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>Made by Zayn Joojo Moujaled</footer>
+  </main>
+</body>
+</html>
